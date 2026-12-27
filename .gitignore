@@ -1,0 +1,40 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Project-specific configuration and private data
+config/project-profile.md
+config/*-local.*
+config/private/**
+data/**
+private/**
+exports/**
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.jsonl
+*.csv
+*.xlsx
+*.xls
+*.secret
+*.credential
+!*.sample.csv
+!*.sample.jsonl
+!*.sample.parquet
+!*.sample.xlsx
+!*.sample.xls
+
+# Generated and private work
+outputs/*
+!outputs/.gitkeep
+!outputs/*.sample.md
+!outputs/*.sample.csv
+!outputs/*.sample.json
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
